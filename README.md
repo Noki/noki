@@ -24,16 +24,16 @@ If you want to know more about me head over to my [personal website](https://www
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1829](https://github.com/freifunk-berlin/bbb-configs/pull/1829) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-2. 💪 Opened PR [#1829](https://github.com/freifunk-berlin/bbb-configs/pull/1829) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-3. 🗣 Commented on [#9237](https://github.com/openwrt/luci/pull/9237#issuecomment-7576116668) in [openwrt/luci](https://github.com/openwrt/luci)
-4. 🗣 Commented on [#31257](https://github.com/openwrt/packages/pull/31257#issuecomment-7561756528) in [openwrt/packages](https://github.com/openwrt/packages)
-5. 💪 Opened PR [#641](https://github.com/freifunk-berlin/falter-packages/pull/641) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-6. 💪 Opened PR [#639](https://github.com/freifunk-berlin/falter-packages/pull/639) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-7. 🎉 Merged PR [#637](https://github.com/freifunk-berlin/falter-packages/pull/637) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-8. 🗣 Commented on [#637](https://github.com/freifunk-berlin/falter-packages/pull/637#issuecomment-7340413293) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-9. 💪 Opened PR [#637](https://github.com/freifunk-berlin/falter-packages/pull/637) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-10. 🎉 Merged PR [#1821](https://github.com/freifunk-berlin/bbb-configs/pull/1821) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+1. 💪 Opened PR [#1835](https://github.com/freifunk-berlin/bbb-configs/pull/1835) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+2. 🗣 Commented on [#199](https://github.com/freifunk-berlin/meta/issues/199#issuecomment-7650900944) in [freifunk-berlin/meta](https://github.com/freifunk-berlin/meta)
+3. 🗣 Commented on [#224](https://github.com/freifunk-berlin/meta/issues/224#issuecomment-7650852461) in [freifunk-berlin/meta](https://github.com/freifunk-berlin/meta)
+4. 🎉 Merged PR [#1829](https://github.com/freifunk-berlin/bbb-configs/pull/1829) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+5. 💪 Opened PR [#1829](https://github.com/freifunk-berlin/bbb-configs/pull/1829) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+6. 🗣 Commented on [#9237](https://github.com/openwrt/luci/pull/9237#issuecomment-7576116668) in [openwrt/luci](https://github.com/openwrt/luci)
+7. 🗣 Commented on [#31257](https://github.com/openwrt/packages/pull/31257#issuecomment-7561756528) in [openwrt/packages](https://github.com/openwrt/packages)
+8. 💪 Opened PR [#641](https://github.com/freifunk-berlin/falter-packages/pull/641) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
+9. 💪 Opened PR [#639](https://github.com/freifunk-berlin/falter-packages/pull/639) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
+10. 🎉 Merged PR [#637](https://github.com/freifunk-berlin/falter-packages/pull/637) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
 <!--END_SECTION:activity-->
 
 ## Some Stats
