@@ -24,16 +24,16 @@ If you want to know more about me head over to my [personal website](https://www
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1848](https://github.com/freifunk-berlin/bbb-configs/pull/1848) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-2. 🎉 Merged PR [#639](https://github.com/freifunk-berlin/falter-packages/pull/639) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
-3. 💪 Opened PR [#1848](https://github.com/freifunk-berlin/bbb-configs/pull/1848) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-4. 🎉 Merged PR [#1847](https://github.com/freifunk-berlin/bbb-configs/pull/1847) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-5. 💪 Opened PR [#1847](https://github.com/freifunk-berlin/bbb-configs/pull/1847) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-6. 🎉 Merged PR [#1840](https://github.com/freifunk-berlin/bbb-configs/pull/1840) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-7. 💪 Opened PR [#1840](https://github.com/freifunk-berlin/bbb-configs/pull/1840) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-8. 🎉 Merged PR [#1838](https://github.com/freifunk-berlin/bbb-configs/pull/1838) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-9. 💪 Opened PR [#1838](https://github.com/freifunk-berlin/bbb-configs/pull/1838) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
-10. 🎉 Merged PR [#1837](https://github.com/freifunk-berlin/bbb-configs/pull/1837) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+1. 🎉 Merged PR [#1857](https://github.com/freifunk-berlin/bbb-configs/pull/1857) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+2. 💪 Opened PR [#1857](https://github.com/freifunk-berlin/bbb-configs/pull/1857) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+3. 💪 Opened PR [#1856](https://github.com/freifunk-berlin/bbb-configs/pull/1856) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+4. 🎉 Merged PR [#1848](https://github.com/freifunk-berlin/bbb-configs/pull/1848) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+5. 🎉 Merged PR [#639](https://github.com/freifunk-berlin/falter-packages/pull/639) in [freifunk-berlin/falter-packages](https://github.com/freifunk-berlin/falter-packages)
+6. 💪 Opened PR [#1848](https://github.com/freifunk-berlin/bbb-configs/pull/1848) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+7. 🎉 Merged PR [#1847](https://github.com/freifunk-berlin/bbb-configs/pull/1847) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+8. 💪 Opened PR [#1847](https://github.com/freifunk-berlin/bbb-configs/pull/1847) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+9. 🎉 Merged PR [#1840](https://github.com/freifunk-berlin/bbb-configs/pull/1840) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
+10. 💪 Opened PR [#1840](https://github.com/freifunk-berlin/bbb-configs/pull/1840) in [freifunk-berlin/bbb-configs](https://github.com/freifunk-berlin/bbb-configs)
 <!--END_SECTION:activity-->
 
 ## Some Stats
